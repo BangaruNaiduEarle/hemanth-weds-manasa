@@ -35,22 +35,22 @@ export const INVITATION_DATA = {
   },
 
   family: {
-    name: "Mutta vari",
-    nameTelugu: "ముట్టా వారి",
+    name: "Matta vari",
+    nameTelugu: "మట్టా వారి",
   },
 
   parents: {
     groom: {
-      father: "Sri Mutta Venkata Krishnarao",
+      father: "Sri Matta Venkata Krishnarao",
       mother: "Smt. Chandrika",
-      fatherTelugu: "శ్రీ ముట్టా వెంకట కృష్ణారావు",
+      fatherTelugu: "శ్రీ మట్టా వెంకట కృష్ణారావు",
       motherTelugu: "శ్రీమతి చంద్రిక",
     },
     bride: {
-      father: "Sri Mutta Chiranjeevirao",
-      mother: "Smt. Janaki",
-      fatherTelugu: "శ్రీ ముట్టా చిరంజీవిరావు",
-      motherTelugu: "శ్రీమతి జానకి",
+      father: "Sri Velaga Ramprasad",
+      mother: "Smt. Satyaveni",
+      fatherTelugu: "శ్రీ వెలగ రాంప్రసాద్",
+      motherTelugu: "శ్రీమతి సత్యవేణి",
     },
     brideGrandparents: {
       grandfather: "",
